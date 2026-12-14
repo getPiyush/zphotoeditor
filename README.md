@@ -66,7 +66,7 @@ the build once on a machine (or CI runner) of each.
 
 ### What you need on every OS
 
-- Python 3.10 or newer, 64-bit. See the per-OS notes below for which versions work.
+- Python 3.11 or newer, 64-bit. See the per-OS notes below for which versions work.
 - An internet connection. The first build downloads PyTorch and the other
   dependencies, which is several GB.
 - Optional: run `python app.py` once before building so the Real-ESRGAN
